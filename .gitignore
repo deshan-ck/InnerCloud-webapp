@@ -1,0 +1,65 @@
+# ============================================================
+#  InnerCloud — .gitignore
+# ============================================================
+
+# ------ Node / NPM ------
+node_modules/
+client/node_modules/
+server/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+.pnp
+.pnp.js
+package-lock.json
+client/package-lock.json
+server/package-lock.json
+yarn.lock
+client/yarn.lock
+
+# ------ Environment files (NEVER commit secrets!) ------
+.env
+.env.local
+.env.development
+.env.production
+.env.test
+.env*.local
+server/.env
+client/.env
+
+# ------ Next.js build output ------
+client/.next/
+/out/
+/build
+server/dist
+
+# ------ Uploaded user files (large binary data) ------
+server/uploads/
+
+# ------ Prisma generated files ------
+server/prisma/migrations/
+# Keep schema.prisma — it should be committed
+
+# ------ Debug / temporary scripts (cleanup files) ------
+server/diagnose_gigs.js
+server/diagnose_graphic.js
+server/dump_utf8.js
+server/fix_data.js
+server/test_query.js
+server/db_dump.txt
+server/gigs_utf8.json
+server/graphic_dump.json
+
+# ------ OS / Editor ------
+.DS_Store
+Thumbs.db
+*.pem
+.vercel
+
+# ------ TypeScript ------
+*.tsbuildinfo
+next-env.d.ts
+
+# ------ Test coverage ------
+/coverage
